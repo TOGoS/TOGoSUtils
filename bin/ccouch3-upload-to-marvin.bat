@@ -12,7 +12,7 @@ set "command=java -jar %CCOUCH3_JAR% upload -repo:%CCOUCH_REPO_NAME% %CCOUCH_REP
 set any_remotes=0
 
 if defined FS_MARVIN_SSH_PORT set "portarg=-P %FS_MARVIN_SSH_PORT%"
-if defined FS_MARVIN_SSH_HOSTNAME (set "command=%command% -command-server:fs.marvin plink -batch -P %FS_MARVIN_SSH_PORT% tog@%FS_MARVIN_SSH_HOSTNAME% ccouch3 command-server -repo ~/.ccouch -sector %ccouch_store_sector% ";"" && set any_remotes=1)
+if defined FS_MARVIN_SSH_HOSTNAME (set "command=%command% -command-server:fs.marvin plink -batch %portarg% tog@%FS_MARVIN_SSH_HOSTNAME% ccouch3 command-server -repo ~/.ccouch -sector %ccouch_store_sector% ";"" && set any_remotes=1)
 if defined TOGOS_FBS_SSH_PORT set "portarg=-P %TOGOS_FBS_SSH_PORT%"
 if defined TOGOS_FBS_SSH_HOSTNAME (set "command=%command% -command-server:togos-fbs plink -batch %portarg% tog@%TOGOS_FBS_SSH_HOSTNAME% ccouch3 command-server -repo ~/.ccouch -sector %ccouch_store_sector% ";"" && set any_remotes=1)
 
