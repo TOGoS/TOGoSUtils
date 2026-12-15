@@ -73,6 +73,7 @@
 (global-set-key (kbd "M-g e t") 'visit-eit-timelog)
 (global-set-key (kbd "M-g t p w") 'visit-tog-weekly-plan)
 (global-set-key (kbd "M-g t p m") 'visit-tog-monthly-plan)
+(global-set-key (kbd "M-g t p d") 'visit-tog-daily-plan)
 (global-set-key (kbd "M-g t t") 'visit-tog-tasks)
 (global-set-key (kbd "M-g e b") 'visit-bodylog)
 (global-set-key (kbd "M-g e h") 'visit-self-help)
