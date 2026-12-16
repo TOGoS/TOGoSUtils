@@ -94,6 +94,7 @@
 (global-set-key (kbd "M-g s g d") 'visit-synthgen2100-devlog)
 (global-set-key (kbd "M-g w p") 'visit-workshop-parts-file)
 (global-set-key (kbd "M-g w i a") 'visit-workshop-available-ids-file)
+(global-set-key (kbd "M-g 3 p i") 'visit-3d-printing-ideas-doc)
 (global-set-key (kbd "M-g 3 p d") 'visit-3d-printing-data)
 (global-set-key (kbd "M-g 3 p l") 'visit-3d-printing-log)
 (global-set-key (kbd "M-g 3 p p") 'visit-3d-parts-doc)
